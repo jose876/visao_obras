@@ -1,0 +1,22 @@
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Modelos de IA
+*.pt
+*.onnx
+
+# Vídeos
+videos/*
+!videos/.gitkeep
+
+#tests 
+tests/obra_teste.jpg
+# Configurações locais
+.env
+
+# VS Code
+.vscode/
