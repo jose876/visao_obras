@@ -8,7 +8,7 @@ class DetectorPessoas:
         resultados = self.modelo.track(
             imagem,
             persist=True,
-            tracker="bytetrack.yaml",
+            tracker="configs/bytetrack.yaml",
             classes=[0],
             verbose=False
         )

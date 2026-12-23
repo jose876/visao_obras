@@ -19,4 +19,5 @@ tests/obra_teste.jpg
 .env
 
 # VS Code
-.vscode/
+.vscode/app/deteccoes.csv
+app/deteccoes.csv
